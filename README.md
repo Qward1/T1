@@ -258,7 +258,7 @@ docker-compose.yml
 
 ### Демо
 - https://disk.yandex.ru/i/w5etHwmIw02v3g - видео работы
-- https://drive.google.com/file/d/1bbyEQM_fU422N_zi1pW6FJ2zC8ZorhF7/view?usp=sharing - Презентация
+- https://drive.google.com/drive/folders/1Q8uWzRMheEKGuIP63rzVqQROWsZ27T3P?usp=sharing - Презентация + запись питчей(23:00 наша команда)
 
 ---
 
