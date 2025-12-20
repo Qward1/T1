@@ -223,17 +223,7 @@ ADMIN_TOKEN=change_me                  # токен для защищённых 
 - **Backend (FastAPI)**: поиск/классификация/управление индексом.
 - **Storage**: SQLite (`data/`).
 - **External API**: SCIBOX (если используется для поиска/классификации).
-
-Диаграмма (Mermaid):
-~~~mermaid
-flowchart LR
-  U[Оператор/Аналитик (браузер)] --> FE[Frontend (static)]
-  FE -->|HTTP JSON| API[FastAPI Backend]
-  API --> DB[(SQLite /data)]
-  API --> IDX[FAQ Index / Rebuild]
-  API --> EXT[External API (SCIBOX)]
-~~~
-
+подробнее можно увидеть в презентации
 ---
 
 ## Структура проекта
@@ -253,11 +243,13 @@ docker-compose.yml
 
 ### Скриншоты
 
-| Операторская панель | Аналитика |
-| --- | --- |
-| ![Операторская панель](https://github.com/user-attachments/assets/3587017c-94c4-45a5-8309-5e5dd37defda)
- | ![Аналитика]<img width="1839" height="924" alt="image" src="https://github.com/user-attachments/assets/41a9385c-f726-46ac-8ec1-f9fa166f2f51" /><img width="1775" height="924" alt="image" src="https://github.com/user-attachments/assets/28e33bc0-b6b4-4db8-9a06-4487efa3ca99" />
-|
+| Операторская панель |
+| --- |
+| ![Операторская панель](https://github.com/user-attachments/assets/3587017c-94c4-45a5-8309-5e5dd37defda)|
+
+| Аналитика |
+| --- |
+| ![Аналитика]<img width="1839" height="924" alt="image" src="https://github.com/user-attachments/assets/41a9385c-f726-46ac-8ec1-f9fa166f2f51" /><img width="1775" height="924" alt="image" src="https://github.com/user-attachments/assets/28e33bc0-b6b4-4db8-9a06-4487efa3ca99" />|
 
 | Пользовательская панель |
 | --- |
