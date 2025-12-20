@@ -223,7 +223,8 @@ ADMIN_TOKEN=change_me                  # токен для защищённых 
 - **Backend (FastAPI)**: поиск/классификация/управление индексом.
 - **Storage**: SQLite (`data/`).
 - **External API**: SCIBOX (если используется для поиска/классификации).
-подробнее можно увидеть в презентации
+- подробнее можно увидеть в презентации
+
 ---
 
 ## Структура проекта
@@ -253,10 +254,9 @@ docker-compose.yml
 
 | Пользовательская панель |
 | --- |
-| ![Пользовательская панель](https://github.com/user-attachments/assets/a9525164-d9d6-4798-8aa3-3a01091d97d9)
-|
+| ![Пользовательская панель](https://github.com/user-attachments/assets/a9525164-d9d6-4798-8aa3-3a01091d97d9)|
 
-### Демо (если есть)
+### Демо
 - https://disk.yandex.ru/i/w5etHwmIw02v3g - видео работы
 - https://drive.google.com/file/d/1bbyEQM_fU422N_zi1pW6FJ2zC8ZorhF7/view?usp=sharing - Презентация
 
